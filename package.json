@@ -1,0 +1,48 @@
+{
+  "name": "@koreanhole/mobile-use-llm-cli",
+  "version": "0.1.0",
+  "description": "Run unmodified minitap-ai/mobile-use using Codex CLI via a local OpenAI-compatible proxy",
+  "type": "module",
+  "license": "MIT",
+  "author": "Soonhyeong Kwon <koreanhole1@gmail.com>",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "mobile-use-llm-cli": "./bin/mobile-use-llm-cli.js",
+    "mobile-use-codex": "./bin/mobile-use-llm-cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "SECURITY_AUDIT.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mobile-use",
+    "codex",
+    "codex-cli",
+    "openai-proxy",
+    "android",
+    "ios",
+    "llm-cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koreanhole/mobile-use-llm-cli.git"
+  },
+  "homepage": "https://github.com/koreanhole/mobile-use-llm-cli#readme",
+  "bugs": {
+    "url": "https://github.com/koreanhole/mobile-use-llm-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
